@@ -1,5 +1,7 @@
 Welcome to the Studio-SK wiki!
-# Applications: Studio-SK
+# Applications: 
+* Studio-SK
+
 # Team Members: 
 * Seetharaman Raghuraman
 * Sriram Venkat
