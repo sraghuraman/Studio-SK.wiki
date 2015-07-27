@@ -7,5 +7,5 @@ Welcome to the Studio-SK wiki!
 * Sriram Venkat
 
 # References
-[Where do I Start](http://lifehacker.com/i-want-to-write-ios-apps-where-do-i-start-1644802175)
-[Examples of Well Coded Apps](http://stackoverflow.com/questions/3306039/examples-of-well-coded-cocoa-iphone-apps-on-github)
+* [Where do I Start](http://lifehacker.com/i-want-to-write-ios-apps-where-do-i-start-1644802175)
+* [Examples of Well Coded Apps](http://stackoverflow.com/questions/3306039/examples-of-well-coded-cocoa-iphone-apps-on-github)
