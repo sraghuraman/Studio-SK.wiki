@@ -10,3 +10,4 @@ Welcome to the Studio-SK wiki!
 * [Where do I Start](http://lifehacker.com/i-want-to-write-ios-apps-where-do-i-start-1644802175)
 * [Examples of Well Coded Apps](http://stackoverflow.com/questions/3306039/examples-of-well-coded-cocoa-iphone-apps-on-github)
 * [Apple AVFoundation Programming Guide](https://developer.apple.com/library/ios/documentation/AudioVideo/Conceptual/AVFoundationPG/Articles/04_MediaCapture.html)
+* [Stream iOS Camera on another device](http://apple.stackexchange.com/questions/36999/stream-ios-camera-live-video-to-other-device-over-wifi)
