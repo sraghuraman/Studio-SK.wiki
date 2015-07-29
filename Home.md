@@ -10,6 +10,7 @@ Welcome to the Studio-SK wiki!
 
 
 # References
+* [Step by Step Build of App] (http://www.wikihow.com/Make-an-iPhone-App)
 * [How I build my first app](http://stationinthemetro.com/2012/04/21/how-i-learned-objective-c-cocoa-and-developed-an-iphone-app)
 * [Where do I Start](http://lifehacker.com/i-want-to-write-ios-apps-where-do-i-start-1644802175)
 * [Examples of Well Coded Apps](http://stackoverflow.com/questions/3306039/examples-of-well-coded-cocoa-iphone-apps-on-github)
