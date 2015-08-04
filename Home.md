@@ -10,6 +10,7 @@ Welcome to the Studio-SK wiki!
 
 
 # References
+* [iOS App Programming Guide] (https://developer.apple.com/library/ios/documentation/iPhone/Conceptual/iPhoneOSProgrammingGuide/iPhoneAppProgrammingGuide.pdf)
 * [Step by Step Build of App] (http://www.wikihow.com/Make-an-iPhone-App)
 * [How I build my first app](http://stationinthemetro.com/2012/04/21/how-i-learned-objective-c-cocoa-and-developed-an-iphone-app)
 * [Where do I Start](http://lifehacker.com/i-want-to-write-ios-apps-where-do-i-start-1644802175)
